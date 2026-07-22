@@ -1,0 +1,21 @@
+body {
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        /* IMPORTANTE: Leaflet necesita que el contenedor tenga una altura definida */
+        #mapa {
+            height: 500px;
+            width: 90%;
+            margin: 0 auto;
+            border: 2px solid #333;
+        }
+
+/* Para celulares (pantallas de hasta 600px de ancho) */
+@media (max-width: 600px) {
+    #mapa {
+        height: 350px;
+        width: 100%;
+        border: none;
+    }
+}

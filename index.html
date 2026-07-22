@@ -1,45 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Open street Map</title>
+    <title>Ejercicio 1 - Mapa básico La Plata</title>
 
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-
-    <style>
-        #mi_mapa{
-            height: 600px;
-            width: 950px;
-        }
-    </style>
+    <!-- CSS de Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
     
 </head>
-
 <body>
-    
-    <div id="mi_mapa"></div>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
-    <script>
-        let map = L.map('mi_mapa').setView([-34.92132, -57.95455], 15)
+    <div id="mapa"></div>
 
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        }).addTo(map);
+    <!-- JS de Leaflet -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-        //Añadir marcador
-
-        //Sin nada
-        L.marker([-34.925881, -57.941937]).addTo(map)
-        //Añadir marcador con nombre al clickear
-        L.marker([-34.932516, -57.941680]).addTo(map).bindPopup("Parada número 1983")
-        //Añadir marcador con nombre al cargar el mapa
-        L.marker([-34.941962, -57.951902]).addTo(map).bindPopup("Parada 202 (G y H)").openPopup()
-    </script>
+    <script src="script.js"></script>
 
 </body>
-
 </html>
